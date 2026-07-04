@@ -1,0 +1,9 @@
+using RecruitmentSystem.Domain.Entities;
+
+namespace RecruitmentSystem.Application.Common.Interfaces;
+
+public interface IJwtTokenGenerator
+{
+    string GenerateAccessToken(User user);
+    string GenerateRefreshToken();
+}
